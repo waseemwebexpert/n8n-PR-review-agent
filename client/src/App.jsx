@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import ContactForm from './components/ContactForm.jsx';
 
 const features = [
   {
@@ -65,7 +66,10 @@ export default function App() {
     <>
       <header className="nav">
         <span className="logo">ReviewBot</span>
-        <a href="#waitlist" className="btn btn-small">Join waitlist</a>
+        <nav className="nav-links">
+          <a href="#contact">Contact</a>
+          <a href="#waitlist" className="btn btn-small">Join waitlist</a>
+        </nav>
       </header>
 
       <main>
@@ -120,6 +124,8 @@ export default function App() {
           </form>
           {status.message && <p className={`status ${status.type}`}>{status.message}</p>}
         </section>
+
+        <ContactForm />
       </main>
 
       <footer className="footer">© {new Date().getFullYear()} ReviewBot. Built with MERN.</footer>

@@ -34,3 +34,4 @@ npm run dev        # http://localhost:5173 (proxies /api to the server)
 | GET    | `/api/health`             | Health check           |
 | POST   | `/api/subscribers`        | Join the waitlist      |
 | GET    | `/api/subscribers/count`  | Number of subscribers  |
+| POST   | `/api/contact`            | Send a contact message (3/min per IP) |
